@@ -1,0 +1,32 @@
+name: Recover FHD_RealClock Drive full package original sources
+on:
+  push:
+    paths:
+      - '.github/workflows/publish-fhd-realclock-drive-full.yml'
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  extract:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: git clone --depth=1 https://github.com/Xenomorphchyma/SRHD-XenoModKit.git /tmp/SRHD-XenoModKit
+      - name: Verify ZIP and export original source
+        env:
+          PYTHONPATH: /tmp/SRHD-XenoModKit:1FHD_RealClock_v1.3_D3D9_DRIVE_FULL_Nexus-GitHub/tools
+        run: |
+          python '1FHD_RealClock_v1.3_D3D9_DRIVE_FULL_Nexus-GitHub/tools/nexus_source_export.py' --archive '1FHD_RealClock_v1.3_D3D9_DRIVE_FULL_Nexus-GitHub/install/FHD_RealClock_v1.3_D3D9_TEST.zip' --target '1FHD_RealClock_v1.3_D3D9_DRIVE_FULL_Nexus-GitHub' --sha256 97045df0d091e32b5bec8489837ee9c7fb6c297091de220108b5dbab68610e29 --mod 'FHD_RealClock'
+      - name: Commit verified source
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add -- '1FHD_RealClock_v1.3_D3D9_DRIVE_FULL_Nexus-GitHub/SOURCE' '1FHD_RealClock_v1.3_D3D9_DRIVE_FULL_Nexus-GitHub/VALIDATION_REPORT.json'
+          if ! git diff --cached --quiet; then
+            git commit -m 'Extract FHD_RealClock original full Drive package sources'
+            git pull --rebase origin main
+            git push origin HEAD:main
+          fi

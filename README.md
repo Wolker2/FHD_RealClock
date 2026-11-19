@@ -22,3 +22,9 @@
 - [Исходники 0.1.1](1FHD_RealClock_0.1.1_TEST_Nexus-GitHub/SOURCE)
 
 Предыдущие версии не заменяются.
+
+
+## Полная сборка Google Drive — v1.3 D3D9 Full Drive bundle
+
+- [Оригинальный полный ZIP](1FHD_RealClock_v1.3_D3D9_DRIVE_FULL_Nexus-GitHub/install/FHD_RealClock_v1.3_D3D9_TEST.zip)
+- [Исходники и проверка](1FHD_RealClock_v1.3_D3D9_DRIVE_FULL_Nexus-GitHub)
