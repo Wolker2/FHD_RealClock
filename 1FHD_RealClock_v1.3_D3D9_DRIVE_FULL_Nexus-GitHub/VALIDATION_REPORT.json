@@ -1,0 +1,75 @@
+{
+  "mod": "FHD_RealClock",
+  "source_archive": "FHD_RealClock_v1.3_D3D9_TEST.zip",
+  "archive_sha256": "97045df0d091e32b5bec8489837ee9c7fb6c297091de220108b5dbab68610e29",
+  "archive_file_count": 14,
+  "original_files_in_source": 3,
+  "text_or_code_files": 1,
+  "byte_exact_DAT_to_JSON": 0,
+  "png_files": 0,
+  "data_loss_in_original_archive": false,
+  "dll_source_recovered_from_compiled_binary": false,
+  "game_tested": false,
+  "warnings": [
+    "Cannot roundtrip DAT Mods/FHD_MODS/FHD_RealClock/CFG/Main.dat: DAT CRC mismatch / wrong format",
+    "Cannot roundtrip DAT Mods/FHD_MODS/FHD_RealClock/CFG/Rus/Lang.dat: DAT CRC mismatch / wrong format"
+  ],
+  "files": {
+    "Mods/FHD_MODS/FHD_RealClock/CFG/Main.dat": {
+      "size": 254,
+      "sha256": "e2f8fb1e83eb7680bf28d8cecde69a62fe4099636ed5811a3fad82e8eb66ce44"
+    },
+    "Mods/FHD_MODS/FHD_RealClock/CFG/Rus/Lang.dat": {
+      "size": 246,
+      "sha256": "038812ea7f5c193ba258a29b3adfd20a240ad12222c7a49dd1dfda5f8933c030"
+    },
+    "Mods/FHD_MODS/FHD_RealClock/ModuleInfo.txt": {
+      "size": 1604,
+      "sha256": "abc594c2b875aec1682bb13911f449d1947f7c22a8f8b548915047d5ed611fda"
+    },
+    "Mods/FHD_MODS/FHD_RealClock/Native/FHDRealClock.dll": {
+      "size": 62976,
+      "sha256": "19c17cc107b1cfcb38c7be535776dcce2aba049215e9f95c6cd2f67bb5ca9851"
+    },
+    "dsound.dll": {
+      "size": 79360,
+      "sha256": "ff8f36a294294fedd97a6846cbd390b7cbf46187878194c517935e16843b289b"
+    },
+    "XenoCore.dll": {
+      "size": 333824,
+      "sha256": "28f8f59cb00d08b5134e3bf38c4d17544517a5a213b783ba5edfb2b3cb109f3c"
+    },
+    "XenoNative.ini": {
+      "size": 168,
+      "sha256": "ee125e7ef4ff5f05747261fa12a1fe1455b2a0d39b6548c1e65d71cd4c5c9f82"
+    },
+    "XenoNative/Plugins/FHD_FastNewGame/FHD_FastNewGame.ini": {
+      "size": 509,
+      "sha256": "c722e0c24796add00a7795009b387772750c8451b1924e641edb869d9dc93d50"
+    },
+    "XenoNative/Plugins/FHD_FastNewGame/FHD_FastNewGame.XenoPlugin.dll": {
+      "size": 11597,
+      "sha256": "3225b73c06e2e82cfb7ec21a20951fd3b6a1e3584093a77f4ceef51f01e1d08d"
+    },
+    "XenoNative/Plugins/FHD_FastNewGame/XenoNativePlugin.ini": {
+      "size": 95,
+      "sha256": "5db922be66df9a634bf3fcf321362f53604aed45defdfd5ce5a3fee161a3b600"
+    },
+    "XenoNative/Plugins/XenoStable/README_RU.txt": {
+      "size": 4430,
+      "sha256": "30fa3b17d5b311c1c5e0871cc8e860ed5eb23d833fb833cc0296b3598dfecd29"
+    },
+    "XenoNative/Plugins/XenoStable/XenoNativePlugin.ini": {
+      "size": 78,
+      "sha256": "af86e23f870126d319aa06b00e5078812e172e6974065fc61b1e224220a5e75d"
+    },
+    "XenoNative/Plugins/XenoStable/XenoStable.ini": {
+      "size": 282,
+      "sha256": "425c98c9b73ab35717497c3dfa8bec950359ea89dd4ae8ecc95afa3e906c3f6f"
+    },
+    "XenoNative/Plugins/XenoStable/XenoStable.Runtime.dll": {
+      "size": 248320,
+      "sha256": "2c0e678c7d1eec6b7dd496473b227e5a9e724b6982de6f5537ceb1a4dc5950ad"
+    }
+  }
+}
