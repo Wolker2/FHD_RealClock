@@ -1,0 +1,22 @@
+BV ^{
+  OnLoad ~{
+    FHDRealClockLoad ^{
+      00=unknown fhdClock=ImportedFunction('FHDRealClock','FHD_ClockInit');
+      01=fhdClock();
+    }
+  }
+  OnStart ~{
+    FHDRealClockStart ^{
+      00=unknown fhdClock=ImportedFunction('FHDRealClock','FHD_ClockInit');
+      01=fhdClock();
+    }
+  }
+}
+Data ^{
+  ScriptLibs ~{
+    FHDRealClock ^{
+      FHD_ClockInit=int,FHD_ClockInit
+      Path=Mods\FHD_MODS\FHD_RealClock\Native\FHDRealClock.dll
+    }
+  }
+}

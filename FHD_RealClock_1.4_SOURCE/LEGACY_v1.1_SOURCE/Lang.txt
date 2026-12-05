@@ -1,0 +1,65 @@
+ShipInfo ^{
+ AddInfo ^{
+  CustomInfos ^{
+   FHDRealClockCore ^{
+    Name=Бортовой хронометр реального времени
+    Description=Служебный контроллер отображения системного времени по центру вверху экрана
+    Icon=0
+    OnActCodeTypes=t_OnStep,t_OnEnteringForm,t_OnReEnteringForm,t_OnLeavingForm,t_OnShowingItemInfo,t_OnShowingShipInfo,t_OnShowingStarInfo
+    OnActCode ~{
+     00=ExecuteCodeFromString(GenerateCodeStringFromBlock('Script.FHDRealClock.Refresh'));
+    }
+   }
+  }
+ }
+}
+Script ^{
+ FHDRealClock ^{
+  Bootstrap ~{
+   00=unknown initClock=ImportedFunction('FHDRealClockNative','FHDClock_Init');
+   01=initClock();
+   02=dword playerShip=Player();
+   03=if(!playerShip)exit;
+   04=int infoIdx=ShipFindCustomShipInfoByType(playerShip,'FHDRealClockCore');
+   05=if(infoIdx==-1)
+   06={
+   07=ShipAddCustomShipInfo(playerShip,'FHDRealClockCore','NoShow',0,0,0,'','','');
+   08=}
+   09=ExecuteCodeFromString(GenerateCodeStringFromBlock('Script.FHDRealClock.Refresh'));
+  }
+  Refresh ~{
+   00=unknown tickFn=ImportedFunction('FHDRealClockNative','FHDClock_Tick');
+   01=unknown getTimeFn=ImportedFunction('FHDRealClockNative','FHDClock_GetTimeStr');
+   02=unknown getSubFn=ImportedFunction('FHDRealClockNative','FHDClock_GetSubStr');
+   03=tickFn();
+   04=str timeStr=getTimeFn();
+   05=str subStr=getSubFn();
+   06=InterfaceText('StarMap','FHDRealClockTime',timeStr);
+   07=InterfaceText('StarMap','FHDRealClockSub',subStr);
+   08=InterfaceText('Planet','FHDRealClockTime',timeStr);
+   09=InterfaceText('Planet','FHDRealClockSub',subStr);
+   10=InterfaceText('PlanetNO','FHDRealClockTime',timeStr);
+   11=InterfaceText('PlanetNO','FHDRealClockSub',subStr);
+   12=InterfaceText('RuinsTalk','FHDRealClockTime',timeStr);
+   13=InterfaceText('RuinsTalk','FHDRealClockSub',subStr);
+   14=InterfaceText('Hangar','FHDRealClockTime',timeStr);
+   15=InterfaceText('Hangar','FHDRealClockSub',subStr);
+   16=InterfaceText('Gov','FHDRealClockTime',timeStr);
+   17=InterfaceText('Gov','FHDRealClockSub',subStr);
+   18=InterfaceText('EquipmentShop','FHDRealClockTime',timeStr);
+   19=InterfaceText('EquipmentShop','FHDRealClockSub',subStr);
+   20=InterfaceText('GoodsShop','FHDRealClockTime',timeStr);
+   21=InterfaceText('GoodsShop','FHDRealClockSub',subStr);
+   22=InterfaceText('Info','FHDRealClockTime',timeStr);
+   23=InterfaceText('Info','FHDRealClockSub',subStr);
+   24=InterfaceText('Ship','FHDRealClockTime',timeStr);
+   25=InterfaceText('Ship','FHDRealClockSub',subStr);
+   26=InterfaceText('Galaxy','FHDRealClockTime',timeStr);
+   27=InterfaceText('Galaxy','FHDRealClockSub',subStr);
+   28=InterfaceText('Journal','FHDRealClockTime',timeStr);
+   29=InterfaceText('Journal','FHDRealClockSub',subStr);
+   30=InterfaceText('Rating','FHDRealClockTime',timeStr);
+   31=InterfaceText('Rating','FHDRealClockSub',subStr);
+  }
+ }
+}

@@ -1,0 +1,6 @@
+LIBRARY FHDRealClock.dll
+EXPORTS
+ FHDClock_Init=FHDClock_Init
+ FHDClock_Tick=FHDClock_Tick
+ FHDClock_GetTimeStr=FHDClock_GetTimeStr
+ FHDClock_GetSubStr=FHDClock_GetSubStr

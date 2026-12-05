@@ -1,0 +1,7 @@
+Bm ^{
+  FHDRealClock ^{
+    ClockA=Mods\FHD_MODS\FHD_RealClock\Data\Image\ClockHUDA.gi
+    ClockD=Mods\FHD_MODS\FHD_RealClock\Data\Image\ClockHUDD.gi
+    ClockN=Mods\FHD_MODS\FHD_RealClock\Data\Image\ClockHUDN.gi
+  }
+}

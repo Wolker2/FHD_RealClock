@@ -1,0 +1,745 @@
+BV ^{
+ OnLoad ^{
+  Runtime ^{
+   FHDRealClockBootstrap ~{
+    00=ExecuteCodeFromString(GenerateCodeStringFromBlock('Script.FHDRealClock.Bootstrap'));
+   }
+  }
+ }
+ OnStart ^{
+  0DayScripts ^{
+   FHDRealClockBootstrap ~{
+    00=ExecuteCodeFromString(GenerateCodeStringFromBlock('Script.FHDRealClock.Bootstrap'));
+   }
+  }
+ }
+}
+Data ^{
+ ScriptLibs ^{
+  FHDRealClockNative ~{
+   Path=Mods\FHD_MODS\FHD_RealClock\Native\FHDRealClock.dll
+   FHDClock_Init=int,FHDClock_Init
+   FHDClock_Tick=int,FHDClock_Tick
+   FHDClock_GetTimeStr=str,FHDClock_GetTimeStr
+   FHDClock_GetSubStr=str,FHDClock_GetSubStr
+  }
+  RealClock=FHDRealClockNative
+ }
+}
+ML ^{
+ StarMap ^{
+  Panel ^{
+   FHDRealClockControl ^{
+    Panel ^{
+     Name=FHDRealClockControl
+     Pos=402,0,-200
+     Size=220,38
+     PosAutoCorrection=True
+     PosAutoCorrectionXCoef=0.5
+     PosAutoCorrectionYCoef=0
+     MoveWorld=False
+     MouseBlocking=False
+     MouseBlockingTest=False
+     GI ^{
+      Active=True
+      Image=Bm.FHDRealClock.ClockN
+      MouseBlocking=False
+      MouseBlockingTest=False
+      Pos=0,0,-1
+      Size=220,38
+     }
+     Label ^{
+      Active=True
+      AlignX=Center
+      AlignY=CenterEx
+      Font=Font.2Huge
+      MouseBlocking=False
+      MouseBlockingTest=False
+      Name=FHDRealClockTime
+      Pos=28,1,-3
+      Size=164,23
+      Text=--:--
+      TextColor=220,248,255
+      TextShadow=1
+      TextShadowColor=0,20,38
+     }
+     Label ^{
+      Active=True
+      AlignX=Center
+      AlignY=CenterEx
+      Font=Font.2Small
+      MouseBlocking=False
+      MouseBlockingTest=False
+      Name=FHDRealClockSub
+      Pos=28,21,-3
+      Size=164,14
+      Text=--.--.----
+      TextColor=130,210,240
+      TextShadow=1
+      TextShadowColor=0,15,30
+     }
+    }
+   }
+  }
+ }
+ Planet ^{
+  Panel ^{
+   FHDRealClockControl ^{
+    Panel ^{
+     Name=FHDRealClockControl
+     Pos=402,0,-200
+     Size=220,38
+     PosAutoCorrection=True
+     PosAutoCorrectionXCoef=0.5
+     PosAutoCorrectionYCoef=0
+     MoveWorld=False
+     MouseBlocking=False
+     MouseBlockingTest=False
+     GI ^{
+      Active=True
+      Image=Bm.FHDRealClock.ClockN
+      MouseBlocking=False
+      MouseBlockingTest=False
+      Pos=0,0,-1
+      Size=220,38
+     }
+     Label ^{
+      Active=True
+      AlignX=Center
+      AlignY=CenterEx
+      Font=Font.2Huge
+      MouseBlocking=False
+      MouseBlockingTest=False
+      Name=FHDRealClockTime
+      Pos=28,1,-3
+      Size=164,23
+      Text=--:--
+      TextColor=220,248,255
+      TextShadow=1
+      TextShadowColor=0,20,38
+     }
+     Label ^{
+      Active=True
+      AlignX=Center
+      AlignY=CenterEx
+      Font=Font.2Small
+      MouseBlocking=False
+      MouseBlockingTest=False
+      Name=FHDRealClockSub
+      Pos=28,21,-3
+      Size=164,14
+      Text=--.--.----
+      TextColor=130,210,240
+      TextShadow=1
+      TextShadowColor=0,15,30
+     }
+    }
+   }
+  }
+ }
+ PlanetNO ^{
+  Panel ^{
+   FHDRealClockControl ^{
+    Panel ^{
+     Name=FHDRealClockControl
+     Pos=402,0,-200
+     Size=220,38
+     PosAutoCorrection=True
+     PosAutoCorrectionXCoef=0.5
+     PosAutoCorrectionYCoef=0
+     MoveWorld=False
+     MouseBlocking=False
+     MouseBlockingTest=False
+     GI ^{
+      Active=True
+      Image=Bm.FHDRealClock.ClockN
+      MouseBlocking=False
+      MouseBlockingTest=False
+      Pos=0,0,-1
+      Size=220,38
+     }
+     Label ^{
+      Active=True
+      AlignX=Center
+      AlignY=CenterEx
+      Font=Font.2Huge
+      MouseBlocking=False
+      MouseBlockingTest=False
+      Name=FHDRealClockTime
+      Pos=28,1,-3
+      Size=164,23
+      Text=--:--
+      TextColor=220,248,255
+      TextShadow=1
+      TextShadowColor=0,20,38
+     }
+     Label ^{
+      Active=True
+      AlignX=Center
+      AlignY=CenterEx
+      Font=Font.2Small
+      MouseBlocking=False
+      MouseBlockingTest=False
+      Name=FHDRealClockSub
+      Pos=28,21,-3
+      Size=164,14
+      Text=--.--.----
+      TextColor=130,210,240
+      TextShadow=1
+      TextShadowColor=0,15,30
+     }
+    }
+   }
+  }
+ }
+ RuinsTalk ^{
+  Panel ^{
+   FHDRealClockControl ^{
+    Panel ^{
+     Name=FHDRealClockControl
+     Pos=402,0,-200
+     Size=220,38
+     PosAutoCorrection=True
+     PosAutoCorrectionXCoef=0.5
+     PosAutoCorrectionYCoef=0
+     MoveWorld=False
+     MouseBlocking=False
+     MouseBlockingTest=False
+     GI ^{
+      Active=True
+      Image=Bm.FHDRealClock.ClockN
+      MouseBlocking=False
+      MouseBlockingTest=False
+      Pos=0,0,-1
+      Size=220,38
+     }
+     Label ^{
+      Active=True
+      AlignX=Center
+      AlignY=CenterEx
+      Font=Font.2Huge
+      MouseBlocking=False
+      MouseBlockingTest=False
+      Name=FHDRealClockTime
+      Pos=28,1,-3
+      Size=164,23
+      Text=--:--
+      TextColor=220,248,255
+      TextShadow=1
+      TextShadowColor=0,20,38
+     }
+     Label ^{
+      Active=True
+      AlignX=Center
+      AlignY=CenterEx
+      Font=Font.2Small
+      MouseBlocking=False
+      MouseBlockingTest=False
+      Name=FHDRealClockSub
+      Pos=28,21,-3
+      Size=164,14
+      Text=--.--.----
+      TextColor=130,210,240
+      TextShadow=1
+      TextShadowColor=0,15,30
+     }
+    }
+   }
+  }
+ }
+ Hangar ^{
+  Panel ^{
+   FHDRealClockControl ^{
+    Panel ^{
+     Name=FHDRealClockControl
+     Pos=402,0,-200
+     Size=220,38
+     PosAutoCorrection=True
+     PosAutoCorrectionXCoef=0.5
+     PosAutoCorrectionYCoef=0
+     MoveWorld=False
+     MouseBlocking=False
+     MouseBlockingTest=False
+     GI ^{
+      Active=True
+      Image=Bm.FHDRealClock.ClockN
+      MouseBlocking=False
+      MouseBlockingTest=False
+      Pos=0,0,-1
+      Size=220,38
+     }
+     Label ^{
+      Active=True
+      AlignX=Center
+      AlignY=CenterEx
+      Font=Font.2Huge
+      MouseBlocking=False
+      MouseBlockingTest=False
+      Name=FHDRealClockTime
+      Pos=28,1,-3
+      Size=164,23
+      Text=--:--
+      TextColor=220,248,255
+      TextShadow=1
+      TextShadowColor=0,20,38
+     }
+     Label ^{
+      Active=True
+      AlignX=Center
+      AlignY=CenterEx
+      Font=Font.2Small
+      MouseBlocking=False
+      MouseBlockingTest=False
+      Name=FHDRealClockSub
+      Pos=28,21,-3
+      Size=164,14
+      Text=--.--.----
+      TextColor=130,210,240
+      TextShadow=1
+      TextShadowColor=0,15,30
+     }
+    }
+   }
+  }
+ }
+ Gov ^{
+  Panel ^{
+   FHDRealClockControl ^{
+    Panel ^{
+     Name=FHDRealClockControl
+     Pos=402,0,-200
+     Size=220,38
+     PosAutoCorrection=True
+     PosAutoCorrectionXCoef=0.5
+     PosAutoCorrectionYCoef=0
+     MoveWorld=False
+     MouseBlocking=False
+     MouseBlockingTest=False
+     GI ^{
+      Active=True
+      Image=Bm.FHDRealClock.ClockN
+      MouseBlocking=False
+      MouseBlockingTest=False
+      Pos=0,0,-1
+      Size=220,38
+     }
+     Label ^{
+      Active=True
+      AlignX=Center
+      AlignY=CenterEx
+      Font=Font.2Huge
+      MouseBlocking=False
+      MouseBlockingTest=False
+      Name=FHDRealClockTime
+      Pos=28,1,-3
+      Size=164,23
+      Text=--:--
+      TextColor=220,248,255
+      TextShadow=1
+      TextShadowColor=0,20,38
+     }
+     Label ^{
+      Active=True
+      AlignX=Center
+      AlignY=CenterEx
+      Font=Font.2Small
+      MouseBlocking=False
+      MouseBlockingTest=False
+      Name=FHDRealClockSub
+      Pos=28,21,-3
+      Size=164,14
+      Text=--.--.----
+      TextColor=130,210,240
+      TextShadow=1
+      TextShadowColor=0,15,30
+     }
+    }
+   }
+  }
+ }
+ EquipmentShop ^{
+  Panel ^{
+   FHDRealClockControl ^{
+    Panel ^{
+     Name=FHDRealClockControl
+     Pos=402,0,-200
+     Size=220,38
+     PosAutoCorrection=True
+     PosAutoCorrectionXCoef=0.5
+     PosAutoCorrectionYCoef=0
+     MoveWorld=False
+     MouseBlocking=False
+     MouseBlockingTest=False
+     GI ^{
+      Active=True
+      Image=Bm.FHDRealClock.ClockN
+      MouseBlocking=False
+      MouseBlockingTest=False
+      Pos=0,0,-1
+      Size=220,38
+     }
+     Label ^{
+      Active=True
+      AlignX=Center
+      AlignY=CenterEx
+      Font=Font.2Huge
+      MouseBlocking=False
+      MouseBlockingTest=False
+      Name=FHDRealClockTime
+      Pos=28,1,-3
+      Size=164,23
+      Text=--:--
+      TextColor=220,248,255
+      TextShadow=1
+      TextShadowColor=0,20,38
+     }
+     Label ^{
+      Active=True
+      AlignX=Center
+      AlignY=CenterEx
+      Font=Font.2Small
+      MouseBlocking=False
+      MouseBlockingTest=False
+      Name=FHDRealClockSub
+      Pos=28,21,-3
+      Size=164,14
+      Text=--.--.----
+      TextColor=130,210,240
+      TextShadow=1
+      TextShadowColor=0,15,30
+     }
+    }
+   }
+  }
+ }
+ GoodsShop ^{
+  Panel ^{
+   FHDRealClockControl ^{
+    Panel ^{
+     Name=FHDRealClockControl
+     Pos=402,0,-200
+     Size=220,38
+     PosAutoCorrection=True
+     PosAutoCorrectionXCoef=0.5
+     PosAutoCorrectionYCoef=0
+     MoveWorld=False
+     MouseBlocking=False
+     MouseBlockingTest=False
+     GI ^{
+      Active=True
+      Image=Bm.FHDRealClock.ClockN
+      MouseBlocking=False
+      MouseBlockingTest=False
+      Pos=0,0,-1
+      Size=220,38
+     }
+     Label ^{
+      Active=True
+      AlignX=Center
+      AlignY=CenterEx
+      Font=Font.2Huge
+      MouseBlocking=False
+      MouseBlockingTest=False
+      Name=FHDRealClockTime
+      Pos=28,1,-3
+      Size=164,23
+      Text=--:--
+      TextColor=220,248,255
+      TextShadow=1
+      TextShadowColor=0,20,38
+     }
+     Label ^{
+      Active=True
+      AlignX=Center
+      AlignY=CenterEx
+      Font=Font.2Small
+      MouseBlocking=False
+      MouseBlockingTest=False
+      Name=FHDRealClockSub
+      Pos=28,21,-3
+      Size=164,14
+      Text=--.--.----
+      TextColor=130,210,240
+      TextShadow=1
+      TextShadowColor=0,15,30
+     }
+    }
+   }
+  }
+ }
+ Info ^{
+  Panel ^{
+   FHDRealClockControl ^{
+    Panel ^{
+     Name=FHDRealClockControl
+     Pos=402,0,-200
+     Size=220,38
+     PosAutoCorrection=True
+     PosAutoCorrectionXCoef=0.5
+     PosAutoCorrectionYCoef=0
+     MoveWorld=False
+     MouseBlocking=False
+     MouseBlockingTest=False
+     GI ^{
+      Active=True
+      Image=Bm.FHDRealClock.ClockN
+      MouseBlocking=False
+      MouseBlockingTest=False
+      Pos=0,0,-1
+      Size=220,38
+     }
+     Label ^{
+      Active=True
+      AlignX=Center
+      AlignY=CenterEx
+      Font=Font.2Huge
+      MouseBlocking=False
+      MouseBlockingTest=False
+      Name=FHDRealClockTime
+      Pos=28,1,-3
+      Size=164,23
+      Text=--:--
+      TextColor=220,248,255
+      TextShadow=1
+      TextShadowColor=0,20,38
+     }
+     Label ^{
+      Active=True
+      AlignX=Center
+      AlignY=CenterEx
+      Font=Font.2Small
+      MouseBlocking=False
+      MouseBlockingTest=False
+      Name=FHDRealClockSub
+      Pos=28,21,-3
+      Size=164,14
+      Text=--.--.----
+      TextColor=130,210,240
+      TextShadow=1
+      TextShadowColor=0,15,30
+     }
+    }
+   }
+  }
+ }
+ Ship ^{
+  Panel ^{
+   FHDRealClockControl ^{
+    Panel ^{
+     Name=FHDRealClockControl
+     Pos=402,0,-200
+     Size=220,38
+     PosAutoCorrection=True
+     PosAutoCorrectionXCoef=0.5
+     PosAutoCorrectionYCoef=0
+     MoveWorld=False
+     MouseBlocking=False
+     MouseBlockingTest=False
+     GI ^{
+      Active=True
+      Image=Bm.FHDRealClock.ClockN
+      MouseBlocking=False
+      MouseBlockingTest=False
+      Pos=0,0,-1
+      Size=220,38
+     }
+     Label ^{
+      Active=True
+      AlignX=Center
+      AlignY=CenterEx
+      Font=Font.2Huge
+      MouseBlocking=False
+      MouseBlockingTest=False
+      Name=FHDRealClockTime
+      Pos=28,1,-3
+      Size=164,23
+      Text=--:--
+      TextColor=220,248,255
+      TextShadow=1
+      TextShadowColor=0,20,38
+     }
+     Label ^{
+      Active=True
+      AlignX=Center
+      AlignY=CenterEx
+      Font=Font.2Small
+      MouseBlocking=False
+      MouseBlockingTest=False
+      Name=FHDRealClockSub
+      Pos=28,21,-3
+      Size=164,14
+      Text=--.--.----
+      TextColor=130,210,240
+      TextShadow=1
+      TextShadowColor=0,15,30
+     }
+    }
+   }
+  }
+ }
+ Galaxy ^{
+  Panel ^{
+   FHDRealClockControl ^{
+    Panel ^{
+     Name=FHDRealClockControl
+     Pos=402,0,-200
+     Size=220,38
+     PosAutoCorrection=True
+     PosAutoCorrectionXCoef=0.5
+     PosAutoCorrectionYCoef=0
+     MoveWorld=False
+     MouseBlocking=False
+     MouseBlockingTest=False
+     GI ^{
+      Active=True
+      Image=Bm.FHDRealClock.ClockN
+      MouseBlocking=False
+      MouseBlockingTest=False
+      Pos=0,0,-1
+      Size=220,38
+     }
+     Label ^{
+      Active=True
+      AlignX=Center
+      AlignY=CenterEx
+      Font=Font.2Huge
+      MouseBlocking=False
+      MouseBlockingTest=False
+      Name=FHDRealClockTime
+      Pos=28,1,-3
+      Size=164,23
+      Text=--:--
+      TextColor=220,248,255
+      TextShadow=1
+      TextShadowColor=0,20,38
+     }
+     Label ^{
+      Active=True
+      AlignX=Center
+      AlignY=CenterEx
+      Font=Font.2Small
+      MouseBlocking=False
+      MouseBlockingTest=False
+      Name=FHDRealClockSub
+      Pos=28,21,-3
+      Size=164,14
+      Text=--.--.----
+      TextColor=130,210,240
+      TextShadow=1
+      TextShadowColor=0,15,30
+     }
+    }
+   }
+  }
+ }
+ Journal ^{
+  Panel ^{
+   FHDRealClockControl ^{
+    Panel ^{
+     Name=FHDRealClockControl
+     Pos=402,0,-200
+     Size=220,38
+     PosAutoCorrection=True
+     PosAutoCorrectionXCoef=0.5
+     PosAutoCorrectionYCoef=0
+     MoveWorld=False
+     MouseBlocking=False
+     MouseBlockingTest=False
+     GI ^{
+      Active=True
+      Image=Bm.FHDRealClock.ClockN
+      MouseBlocking=False
+      MouseBlockingTest=False
+      Pos=0,0,-1
+      Size=220,38
+     }
+     Label ^{
+      Active=True
+      AlignX=Center
+      AlignY=CenterEx
+      Font=Font.2Huge
+      MouseBlocking=False
+      MouseBlockingTest=False
+      Name=FHDRealClockTime
+      Pos=28,1,-3
+      Size=164,23
+      Text=--:--
+      TextColor=220,248,255
+      TextShadow=1
+      TextShadowColor=0,20,38
+     }
+     Label ^{
+      Active=True
+      AlignX=Center
+      AlignY=CenterEx
+      Font=Font.2Small
+      MouseBlocking=False
+      MouseBlockingTest=False
+      Name=FHDRealClockSub
+      Pos=28,21,-3
+      Size=164,14
+      Text=--.--.----
+      TextColor=130,210,240
+      TextShadow=1
+      TextShadowColor=0,15,30
+     }
+    }
+   }
+  }
+ }
+ Rating ^{
+  Panel ^{
+   FHDRealClockControl ^{
+    Panel ^{
+     Name=FHDRealClockControl
+     Pos=402,0,-200
+     Size=220,38
+     PosAutoCorrection=True
+     PosAutoCorrectionXCoef=0.5
+     PosAutoCorrectionYCoef=0
+     MoveWorld=False
+     MouseBlocking=False
+     MouseBlockingTest=False
+     GI ^{
+      Active=True
+      Image=Bm.FHDRealClock.ClockN
+      MouseBlocking=False
+      MouseBlockingTest=False
+      Pos=0,0,-1
+      Size=220,38
+     }
+     Label ^{
+      Active=True
+      AlignX=Center
+      AlignY=CenterEx
+      Font=Font.2Huge
+      MouseBlocking=False
+      MouseBlockingTest=False
+      Name=FHDRealClockTime
+      Pos=28,1,-3
+      Size=164,23
+      Text=--:--
+      TextColor=220,248,255
+      TextShadow=1
+      TextShadowColor=0,20,38
+     }
+     Label ^{
+      Active=True
+      AlignX=Center
+      AlignY=CenterEx
+      Font=Font.2Small
+      MouseBlocking=False
+      MouseBlockingTest=False
+      Name=FHDRealClockSub
+      Pos=28,21,-3
+      Size=164,14
+      Text=--.--.----
+      TextColor=130,210,240
+      TextShadow=1
+      TextShadowColor=0,15,30
+     }
+    }
+   }
+  }
+ }
+}
